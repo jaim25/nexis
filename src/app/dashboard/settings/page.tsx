@@ -48,7 +48,7 @@ export default function SettingsPage() {
           </div>
           <div className="bg-gray-50 rounded-xl p-4">
             <div className="text-gray-400 text-[10px] uppercase font-bold mb-1.5">Client</div>
-            <div className="text-sm font-bold text-navy-900 truncate">{config.clinicName || 'Agrawal Mathur & Associates'}</div>
+            <div className="text-sm font-bold text-navy-900 truncate">{config.clinicName || 'Nexis'}</div>
           </div>
         </div>
 

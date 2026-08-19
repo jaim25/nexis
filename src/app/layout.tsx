@@ -55,9 +55,9 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: 'Agrawal Mathur & Associates | Chartered Accountants',
+  title: 'Nexis | Professional Web Presence & Inquiry Management',
   description:
-    'Trusted Chartered Accounting & financial advisory services in Roorkee, Uttarakhand — tax planning, GST compliance, audits, and business incorporation.',
+    'Web presence and inquiry management platform for Lawyers, Service Professionals, and Service Professionals.',
   icons: {
     icon: '/favicon.svg',
   },

@@ -370,7 +370,7 @@ export default function ScrollVideoStory({
 
       {/* Statutory Footer Disclaimer per Flow spec */}
       <div className="mx-auto max-w-7xl px-5 md:px-8 py-6 text-center text-xs text-white/40 border-t border-white/5">
-        This animation and accompanying text are general information only and do not constitute formal professional tax advice. Statutory rates and rules under the Income Tax Act & GST Act are subject to change. Consult Agrawal Mathur &amp; Associates regarding your entity.
+        This animation and accompanying text are general information only and do not constitute formal professional tax advice. Statutory rates and rules under the Income Tax Act & GST Act are subject to change. Consult Nexis &amp; Associates regarding your entity.
       </div>
     </div>
   );

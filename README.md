@@ -1,4 +1,4 @@
-# Agrawal Mathur & Associates — Website
+# Nexis — Professional Web Presence & Inquiry Management
 
 Next.js (App Router) + TypeScript + Tailwind CSS v4 + Framer Motion.
 

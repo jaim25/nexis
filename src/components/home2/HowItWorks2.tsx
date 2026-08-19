@@ -145,7 +145,7 @@ export default function HowItWorks2() {
               <iframe
                 className="w-full h-full"
                 src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1"
-                title="Agrawal Mathur & Associates Video Overview"
+                title="Nexis Video Overview"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />

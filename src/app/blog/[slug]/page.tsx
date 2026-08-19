@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return {};
-  return { title: `${post.title} | Agrawal Mathur & Associates`, description: post.excerpt };
+  return { title: `${post.title} | Nexis`, description: post.excerpt };
 }
 
 const categoryColor: Record<string, string> = {

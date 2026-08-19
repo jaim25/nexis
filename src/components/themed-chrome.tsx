@@ -75,7 +75,7 @@ export function ThemedHeader({ theme }: { theme: ChromeTheme }) {
             <span className="text-[11px] font-semibold">AMA</span>
           </span>
           <span className={`hidden leading-tight sm:block ${theme.wordmark}`}>
-            <span className={`block text-[15px] ${theme.display}`}>Agrawal Mathur</span>
+            <span className={`block text-[15px] ${theme.display}`}>Nexis</span>
             <span className="block text-[10px] tracking-[0.14em] uppercase opacity-60">
               &amp; Associates
             </span>
@@ -208,7 +208,7 @@ export function ThemedFooter({ theme }: { theme: ChromeTheme }) {
         <div className="grid gap-10 md:grid-cols-4">
           <div>
             <div className={`mb-3 text-lg ${theme.display} ${theme.footerHeading}`}>
-              Agrawal Mathur &amp; Associates
+              Nexis &amp; Associates
             </div>
             <p className={`max-w-xs text-sm leading-relaxed ${theme.footerText}`}>
               Chartered accountants in Roorkee, Uttarakhand. Tax, GST, audit and advisory for
@@ -237,7 +237,7 @@ export function ThemedFooter({ theme }: { theme: ChromeTheme }) {
         <div
           className={`mt-14 flex flex-col gap-3 border-t pt-6 text-xs sm:flex-row sm:items-center sm:justify-between ${theme.footerText}`}
         >
-          <span>&copy; {new Date().getFullYear()} Agrawal Mathur &amp; Associates</span>
+          <span>&copy; {new Date().getFullYear()} Nexis &amp; Associates</span>
           <Link href="/license" className={theme.footerLink}>
             Site status
           </Link>

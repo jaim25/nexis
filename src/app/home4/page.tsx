@@ -10,7 +10,7 @@ import OurBlog4 from '@/components/home4/OurBlog4';
 import CyanCallBar4 from '@/components/home4/CyanCallBar4';
 
 export const metadata: Metadata = {
-  title: 'Home 4 — Financial Planning & 3D Pyramid Advisory | Agrawal Mathur & Associates',
+  title: 'Home 4 — Financial Planning & 3D Pyramid Advisory | Nexis',
   description:
     'Financial Planning For Your Better Future. 3D Pyramid Advisory, 4-Block Core Story, Free Chalkboard Consultation, and Corporate CA Advisory.',
 };

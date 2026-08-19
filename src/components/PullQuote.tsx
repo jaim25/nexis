@@ -10,7 +10,7 @@ export default function PullQuote() {
           quarterly checkbox.
         </blockquote>
         <p className="mt-6 text-sm font-bold uppercase tracking-widest text-gray-400">
-          &mdash; The Partners, Agrawal Mathur &amp; Associates
+          &mdash; The Partners, Nexis &amp; Associates
         </p>
       </div>
     </section>

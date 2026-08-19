@@ -56,7 +56,7 @@ export default function Footer() {
                 <span className="sp-display text-sm text-white">AMA</span>
               </div>
               <div className="leading-tight">
-                <div className="sp-display text-lg text-white">Agrawal Mathur</div>
+                <div className="sp-display text-lg text-white">Nexis</div>
                 <div className="font-sans text-[0.65rem] text-sp-primary tracking-[0.12em] uppercase">
                   &amp; Associates
                 </div>
@@ -151,7 +151,7 @@ export default function Footer() {
 
         <div className="border-t border-sp-line pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/50">
-            &copy; {new Date().getFullYear()} Agrawal Mathur &amp; Associates. All rights reserved.
+            &copy; {new Date().getFullYear()} Nexis &amp; Associates. All rights reserved.
           </p>
           <div className="flex gap-4">
             <a href="#" className="text-xs text-white/50 hover:text-sp-primary-soft">

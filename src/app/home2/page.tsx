@@ -12,9 +12,9 @@ import Faq2 from '@/components/home2/Faq2';
 import Contact2 from '@/components/home2/Contact2';
 
 export const metadata: Metadata = {
-  title: 'Home 2 — Smarter Investing, Brilliantly Spending | Agrawal Mathur & Associates',
+  title: 'Home 2 — Smarter Investing, Brilliantly Spending | Nexis',
   description:
-    'Smarter Investing, Brilliantly Spending. Modern Chartered Accountancy & financial advisory services — tax optimization, GST compliance, audits, and business incorporation.',
+    'Smarter Investing, Brilliantly Spending. Modern Professional Service & financial advisory services — tax optimization, GST compliance, audits, and business incorporation.',
 };
 
 export default function Home2Page() {

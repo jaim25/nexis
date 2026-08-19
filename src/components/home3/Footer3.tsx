@@ -135,7 +135,7 @@ export default function Footer3() {
       <div className="bg-[#0E1E36] text-white py-5 border-t border-ws-pale/20">
         <div className="max-w-7xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div>
-            &copy; {new Date().getFullYear()} Agrawal Mathur &amp; Associates. All rights reserved.
+            &copy; {new Date().getFullYear()} Nexis &amp; Associates. All rights reserved.
           </div>
 
           {/* Center Scroll to Top Button */}

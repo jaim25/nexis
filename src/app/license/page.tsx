@@ -51,7 +51,7 @@ export default function LicenseStatusPage() {
               <div className="flex items-center gap-2 text-white/40 text-[0.65rem] uppercase tracking-widest font-bold mb-2">
                 <Building2 size={13} /> Client
               </div>
-              <div className="text-white font-semibold text-sm">{config.clinicName || config.ownerName || 'Agrawal Mathur & Associates'}</div>
+              <div className="text-white font-semibold text-sm">{config.clinicName || config.ownerName || 'Nexis'}</div>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-xl p-4">
               <div className="flex items-center gap-2 text-white/40 text-[0.65rem] uppercase tracking-widest font-bold mb-2">

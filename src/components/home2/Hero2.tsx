@@ -177,7 +177,7 @@ function AdvisoryPanel() {
         <div className="relative h-20 w-20 overflow-hidden rounded-full border border-ln-line-2 md:h-24 md:w-24">
           <Image
             src="/images/hero-portrait.jpg"
-            alt="Agrawal Mathur &amp; Associates CA expert"
+            alt="Nexis &amp; Associates CA expert"
             fill
             priority
             className="object-cover object-center"
@@ -188,7 +188,7 @@ function AdvisoryPanel() {
             &ldquo;We review every filing line by line before it goes out. That is the whole
             job.&rdquo;
           </p>
-          <p className="text-xs text-ln-subtle">Agrawal Mathur &amp; Associates &middot; Roorkee</p>
+          <p className="text-xs text-ln-subtle">Nexis &amp; Associates &middot; Roorkee</p>
         </div>
       </div>
     </div>

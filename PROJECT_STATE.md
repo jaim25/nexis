@@ -1,13 +1,11 @@
-# Project State — CA (Agrawal Mathur & Associates)
+# Project State — Nexis
 
 Read this at the start of a session. Update it after any change that would leave the next
 session guessing. Keep it current, not exhaustive.
 
 ## What this app is
 
-Satellite for a chartered accountancy practice, appId `CA_PRO_V1`. Single-tenant — this whole
-deployment IS Agrawal Mathur & Associates, not a multi-client SaaS instance. No database of its
-own; every licensed dashboard feature calls the Hub (`../takneek-account`)'s `api/module/*`.
+Satellite application for professional practices (Lawyers, CAs, Consultants), formerly focused solely on CAs. Provides web presence and inquiry management. Every licensed dashboard feature calls the Hub (`../takneek-account`)'s `api/module/*`.
 
 ## Built and live (2026-08-15, live-verified against real data, not just typechecked)
 

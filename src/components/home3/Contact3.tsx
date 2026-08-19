@@ -53,7 +53,7 @@ export default function Contact3() {
                 Schedule a consultation
               </h2>
               <p className="text-ws-pale text-sm sm:text-base leading-relaxed mb-8">
-                Speak directly with our senior Chartered Accountants to discuss your tax
+                Speak directly with our senior Service Professionals to discuss your tax
                 optimization, GST compliance, or corporate restructuring.
               </p>
 

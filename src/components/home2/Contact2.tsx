@@ -66,7 +66,7 @@ export default function Contact2() {
               </h2>
 
               <p className="text-ln-muted text-sm sm:text-base leading-relaxed mb-8">
-                Connect with our team of Chartered Accountants for personalized tax advisory,
+                Connect with our team of Service Professionals for personalized tax advisory,
                 statutory audit, and incorporation services.
               </p>
 

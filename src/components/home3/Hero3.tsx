@@ -46,7 +46,7 @@ export default function Hero3() {
             transition={{ duration: 0.7, delay: 0.12 }}
             className="text-lg leading-relaxed text-ws-body md:col-span-7 md:text-xl"
           >
-            Agrawal Mathur &amp; Associates delivers client-first chartered accountancy &mdash;
+            Nexis &amp; Associates delivers client-first chartered accountancy &mdash;
             strategic tax optimisation, GST filings, statutory audits and wealth advisory. Sustained
             growth, and compliance that does not slip.
           </motion.p>

@@ -7,9 +7,9 @@ import NumbersSpeak3 from '@/components/home3/NumbersSpeak3';
 import Contact3 from '@/components/home3/Contact3';
 
 export const metadata: Metadata = {
-  title: 'Home 3 — What Makes Us Special | Agrawal Mathur & Associates',
+  title: 'Home 3 — What Makes Us Special | Nexis',
   description:
-    'What Makes Us Special. Leading Chartered Accountancy & financial advisory services in India — tax planning, GST compliance, audits, and business advisory.',
+    'What Makes Us Special. Leading Professional Service & financial advisory services in India — tax planning, GST compliance, audits, and business advisory.',
 };
 
 export default function Home3Page() {

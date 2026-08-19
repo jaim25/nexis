@@ -68,7 +68,7 @@ export default function Hero4() {
               transition={{ duration: 0.5 }}
               className="mb-5 text-sm text-white/60"
             >
-              Agrawal Mathur &amp; Associates
+              Nexis &amp; Associates
             </motion.p>
 
             <motion.h1

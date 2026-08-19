@@ -9,9 +9,9 @@ import FAQ5 from '@/components/home5/FAQ5';
 import CTA5 from '@/components/home5/CTA5';
 
 export const metadata: Metadata = {
-  title: 'Home 5 — Premium Financial Advisory | Agrawal Mathur & Associates',
+  title: 'Home 5 — Premium Financial Advisory | Nexis',
   description:
-    'We Make Your Financial Future Crystal Clear. Premium Chartered Accountancy advisory — Tax, GST, Audit, Company Registration & Wealth Planning.',
+    'We Make Your Financial Future Crystal Clear. Premium Professional Service advisory — Tax, GST, Audit, Company Registration & Wealth Planning.',
 };
 
 export default function Home5Page() {

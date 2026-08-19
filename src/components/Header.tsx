@@ -68,7 +68,7 @@ export default function Header() {
             <span className="sp-display text-sm text-white">AMA</span>
           </div>
           <div className="leading-tight hidden sm:block">
-            <div className="sp-display text-base text-sp-ink leading-tight">Agrawal Mathur</div>
+            <div className="sp-display text-base text-sp-ink leading-tight">Nexis</div>
             <div className="font-sans font-normal text-[0.65rem] text-sp-primary tracking-[0.12em] uppercase">
               &amp; Associates
             </div>

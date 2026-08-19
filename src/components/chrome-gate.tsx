@@ -6,7 +6,7 @@ import Footer from './Footer';
 
 // The marketing chrome (Header/Footer) belongs on every route except
 // /dashboard (its own full-screen shell) and /portal (a client opening a
-// document-request link with no context on what "Agrawal Mathur & Associates"
+// document-request link with no context on what "Nexis"
 // the marketing header promotes even means yet — bare page, just the form).
 // Kept as one small client component rather than restructuring every
 // existing marketing route into a route group — root layout stays a server

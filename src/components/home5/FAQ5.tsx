@@ -6,7 +6,7 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    question: 'What services does Agrawal Mathur & Associates offer?',
+    question: 'What services does Nexis offer?',
     answer:
       'We offer a comprehensive suite of financial services including statutory audits, tax advisory (direct and indirect), corporate compliance, bookkeeping, financial reporting, and start-up advisory tailored to your unique business needs.',
   },

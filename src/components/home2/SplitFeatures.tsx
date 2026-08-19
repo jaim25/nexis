@@ -48,7 +48,7 @@ export default function SplitFeatures() {
             </h2>
 
             <p className="text-ln-subtle text-base md:text-lg leading-relaxed mb-8">
-              At Agrawal Mathur &amp; Associates, we combine decades of regulatory expertise with
+              At Nexis &amp; Associates, we combine decades of regulatory expertise with
               modern financial analytics to give your business clarity, total compliance, and
               sustainable growth.
             </p>

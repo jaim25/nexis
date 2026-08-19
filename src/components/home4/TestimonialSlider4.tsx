@@ -8,7 +8,7 @@ import Image from 'next/image';
 const testimonials4 = [
   {
     quote:
-      'Agrawal Mathur & Associates completely transformed our financial audit readiness and GST compliance. Their proactive tax structuring saved us significant capital in FY 2025.',
+      'Nexis completely transformed our financial audit readiness and GST compliance. Their proactive tax structuring saved us significant capital in FY 2025.',
     author: 'Vikramaditya Shah',
     role: 'Managing Director, Apex InfraTech',
     image:

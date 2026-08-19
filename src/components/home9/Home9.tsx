@@ -61,7 +61,7 @@ export default function Home9() {
 
           <div className="relative mx-auto max-w-7xl">
             <p className="mb-6 font-mono text-xs tracking-wider text-ib-primary uppercase">
-              Agrawal Mathur &amp; Associates &middot; Chartered Accountants
+              Nexis &amp; Associates &middot; Service Professionals
             </p>
             <h1 className="ib-display max-w-4xl text-[2.6rem] text-balance text-ib-ink sm:text-6xl lg:text-[4.5rem]">
               Statutory compliance, delivered as infrastructure.

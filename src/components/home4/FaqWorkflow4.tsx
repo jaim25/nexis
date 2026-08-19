@@ -29,7 +29,7 @@ const faqs4 = [
     ],
   },
   {
-    q: 'Can Agrawal Mathur handle multi-state GST filings?',
+    q: 'Can Nexis handle multi-state GST filings?',
     bullets: [
       'Yes, multi-state GST registration across all Indian states.',
       'Monthly/quarterly GSTR-1 and GSTR-3B filings with ITC reconciliation.',

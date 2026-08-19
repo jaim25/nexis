@@ -12,7 +12,7 @@ const values = [
 ];
 
 const checklist = [
-  'ICAI Certified Chartered Accountants',
+  'ICAI Certified Service Professionals',
   '15+ Years of Professional Excellence',
   'Pan-India Multi-State GST Coverage',
   'Startup & MSME Specialist Advisory',
@@ -89,7 +89,7 @@ const About5: React.FC = () => {
             </div>
 
             <p className="text-fg-mute text-lg leading-relaxed font-sans">
-              Founded over 15 years ago, Agrawal Mathur & Associates (AMA) has grown from a
+              Founded over 15 years ago, Nexis (AMA) has grown from a
               specialized practice in Roorkee to a comprehensive chartered accountancy firm serving
               clients nationwide. We believe in empowering businesses with robust financial
               strategies.

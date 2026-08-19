@@ -8,7 +8,7 @@ const testimonials = [
   {
     id: 1,
     quote:
-      'Agrawal Mathur transformed our tax strategy and helped us scale faster without worrying about compliance overhead.',
+      'Nexis transformed our tax strategy and helped us scale faster without worrying about compliance overhead.',
     name: 'Arjun Mehta',
     title: 'CEO TechStart India',
   },

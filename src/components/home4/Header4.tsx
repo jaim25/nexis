@@ -95,7 +95,7 @@ export default function Header4() {
               <span className="nt-display text-sm text-white">AMA</span>
             </div>
             <div className="leading-tight">
-              <div className="nt-display text-lg text-white tracking-wide">Agrawal Mathur</div>
+              <div className="nt-display text-lg text-white tracking-wide">Nexis</div>
               <div className="font-sans font-bold text-[0.65rem] text-nt-teal tracking-[0.2em] uppercase">
                 &amp; Associates
               </div>

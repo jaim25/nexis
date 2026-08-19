@@ -29,7 +29,7 @@ export default function CalculatorsPage() {
             Free Tools &middot; Updated for FY 2025&ndash;26
           </div>
           <h1 className="font-serif font-bold text-3xl md:text-4xl text-white max-w-2xl">
-            Financial Calculators, Built by Chartered Accountants
+            Financial Calculators, Built by Service Professionals
           </h1>
           <p className="text-white/60 mt-3 max-w-xl">
             Run the numbers yourself — income tax, GST, HRA, loan EMI, and SIP growth. Same formulas we use for client work.

@@ -58,7 +58,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.1 }}
               className="mb-9 max-w-xl text-base leading-relaxed text-sp-ink-2 md:text-lg"
             >
-              Agrawal Mathur &amp; Associates delivers precise, ethical, client-centric financial
+              Nexis &amp; Associates delivers precise, ethical, client-centric financial
               advisory &mdash; tax planning, GST compliance, incorporation and audit &mdash; built
               on a foundation of trust and expertise.
             </motion.p>

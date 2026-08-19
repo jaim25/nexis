@@ -16,7 +16,7 @@ export async function POST() {
   return NextResponse.json({
     status: 'VALID',
     config: {
-      clinicName: 'Agrawal Mathur & Associates',
+      clinicName: 'Nexis',
       ownerName: 'Demo Owner',
       plan: 'Pro',
       daysRemaining: 342,

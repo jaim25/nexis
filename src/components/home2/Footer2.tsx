@@ -19,7 +19,7 @@ export default function Footer2() {
               </div>
               <div>
                 <div className="font-grotesk font-semibold text-lg text-white leading-tight">
-                  Agrawal Mathur
+                  Nexis
                 </div>
                 <div className="font-sans text-[0.65rem] text-ln-primary tracking-[0.15em] uppercase">
                   &amp; Associates
@@ -28,7 +28,7 @@ export default function Footer2() {
             </Link>
 
             <p className="text-ln-tertiary text-sm leading-relaxed mb-6">
-              Full-service Chartered Accountancy &amp; financial advisory firm committed to
+              Full-service Professional Service &amp; financial advisory firm committed to
               integrity, accuracy, and client success across Roorkee, Uttarakhand, and Pan-India.
             </p>
 
@@ -155,7 +155,7 @@ export default function Footer2() {
         {/* Bottom Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-ln-subtle gap-4">
           <div>
-            &copy; {new Date().getFullYear()} Agrawal Mathur &amp; Associates. All rights reserved.
+            &copy; {new Date().getFullYear()} Nexis &amp; Associates. All rights reserved.
           </div>
           <div className="flex items-center gap-6">
             <a href="#" className="hover:text-ln-muted transition-colors">

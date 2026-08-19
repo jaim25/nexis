@@ -135,7 +135,7 @@ export default function OurStory4() {
             <h2 className="nt-display text-3xl sm:text-5xl text-nt-ink mb-6">Our story</h2>
 
             <p className="text-nt-charcoal text-base leading-relaxed mb-8">
-              Agrawal Mathur &amp; Associates is a full-service Chartered Accountancy firm
+              Nexis &amp; Associates is a full-service Professional Service firm
               headquartered in Roorkee, Uttarakhand. Over fifteen years, we have built a reputation
               on 4 foundational pillars: Integrity, Transparency, Accuracy, and Excellence.
             </p>

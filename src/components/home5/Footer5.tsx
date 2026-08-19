@@ -49,7 +49,7 @@ export default function Footer5() {
               >
                 A
               </div>
-              <span className="fg-display text-xl tracking-wide">Agrawal Mathur & Associates</span>
+              <span className="fg-display text-xl tracking-wide">Nexis</span>
             </div>
             <p className="text-fg-mute mb-8 font-sans leading-relaxed">
               Empowering businesses with strategic financial insights, tax compliance, and
@@ -162,7 +162,7 @@ export default function Footer5() {
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-6 flex justify-center items-center">
           <p className="text-fg-mute text-sm font-sans text-center">
-            &copy; 2025 Agrawal Mathur & Associates. All rights reserved.
+            &copy; 2025 Nexis. All rights reserved.
           </p>
         </div>
       </div>

@@ -56,7 +56,7 @@ export function Sidebar() {
           {!isCollapsed && (
             <div className="flex flex-col whitespace-nowrap">
               <span className="font-black text-sm tracking-tight text-navy-900 leading-none truncate max-w-[180px]">
-                {config?.clinicName || 'Agrawal Mathur & Associates'}
+                {config?.clinicName || 'Nexis'}
               </span>
               <span className="text-[9px] font-bold text-vivid-pink tracking-widest uppercase mt-1">
                 CA Practice Console

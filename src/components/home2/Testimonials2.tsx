@@ -8,7 +8,7 @@ import Image from 'next/image';
 const testimonials = [
   {
     quote:
-      'Agrawal Mathur & Associates streamlined our entire GST return process and corporate tax structuring. Their team identified key deductions that saved our firm over ₹4 Lakhs in our very first year.',
+      'Nexis streamlined our entire GST return process and corporate tax structuring. Their team identified key deductions that saved our firm over ₹4 Lakhs in our very first year.',
     author: 'Vikramaditya Shah',
     role: 'Managing Director, Apex InfraTech',
     image:

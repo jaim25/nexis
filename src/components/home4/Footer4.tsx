@@ -27,7 +27,7 @@ export default function Footer4() {
                 AMA
               </div>
               <div>
-                <div className="nt-display text-lg text-white">Agrawal Mathur</div>
+                <div className="nt-display text-lg text-white">Nexis</div>
                 <div className="font-sans text-[0.65rem] text-nt-teal tracking-[0.2em] uppercase">
                   &amp; Associates
                 </div>
@@ -96,7 +96,7 @@ export default function Footer4() {
         {/* Bottom Bar */}
         <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-nt-slate">
           <div>
-            &copy; {new Date().getFullYear()} Agrawal Mathur &amp; Associates. All rights reserved.
+            &copy; {new Date().getFullYear()} Nexis &amp; Associates. All rights reserved.
           </div>
 
           {/* Scroll to Top */}

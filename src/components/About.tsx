@@ -83,7 +83,7 @@ export default function About() {
             </h2>
 
             <p className="text-base text-sp-mute leading-relaxed mb-4">
-              Agrawal Mathur &amp; Associates is a full-service Chartered Accountancy firm
+              Nexis &amp; Associates is a full-service Professional Service firm
               headquartered in Roorkee, Uttarakhand. Founded on the principles of integrity,
               precision, and client-first service, we have spent over fifteen years helping
               individuals, startups, SMEs, and large enterprises navigate the complexities of Indian

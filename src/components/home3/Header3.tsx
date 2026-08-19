@@ -63,7 +63,7 @@ export default function Header3() {
           </div>
           <div className="leading-tight">
             <div className="ws-display text-lg text-white tracking-wide leading-tight">
-              Agrawal Mathur
+              Nexis
             </div>
             <div className="font-sans font-bold text-[0.65rem] text-ws-lime tracking-[0.2em] uppercase">
               &amp; Associates

@@ -520,7 +520,7 @@ export default function Home11() {
             </ul>
           </div>
           <div className="mt-6 font-['IBM_Plex_Mono',monospace] text-[11px] text-[#FBF9F5]/35 flex justify-between flex-wrap gap-2.5">
-            <span>Chartered Accountants &middot; ICAI Firm Registration on file</span>
+            <span>Service Professionals &middot; ICAI Firm Registration on file</span>
             <span>Roorkee, Uttarakhand &middot; Delhi NCR &middot; Mumbai</span>
           </div>
         </div>

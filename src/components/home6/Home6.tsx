@@ -51,7 +51,7 @@ export default function Home6() {
         <section ref={pinRef} className="relative h-[190vh]">
           <div className="sticky top-0 flex h-screen flex-col items-center justify-center overflow-hidden px-5">
             <p className="mb-4 text-[15px] font-medium text-ap-primary">
-              Agrawal Mathur &amp; Associates
+              Nexis &amp; Associates
             </p>
             <h1 className="ap-display max-w-4xl text-center text-[2.75rem] text-balance text-ap-ink sm:text-6xl lg:text-7xl">
               Chartered accountancy, without the last-minute scramble.

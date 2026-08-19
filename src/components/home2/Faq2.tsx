@@ -14,7 +14,7 @@ const faqs = [
     a: 'Company incorporation typically takes between 3 to 7 working days, subject to MCA portal response and document verification. Our team handles DSC, DIN, name reservation (RUN/SPICe+), and PAN/TAN allocation end-to-end.',
   },
   {
-    q: 'Can Agrawal Mathur & Associates handle GST filings across multiple states?',
+    q: 'Can Nexis handle GST filings across multiple states?',
     a: 'Yes, we provide centralized multi-state GST registration, monthly GSTR-1 & GSTR-3B filings, input tax credit (ITC) reconciliation, and audit support for businesses operating nationwide across India.',
   },
   {

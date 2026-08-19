@@ -137,7 +137,7 @@ export default function Home10() {
               <div className="absolute inset-[4.5rem] overflow-hidden rounded-full">
                 <Image
                   src="/images/hero-portrait.jpg"
-                  alt="Agrawal Mathur &amp; Associates chartered accountant"
+                  alt="Nexis &amp; Associates chartered accountant"
                   fill
                   priority
                   className="object-cover object-center"

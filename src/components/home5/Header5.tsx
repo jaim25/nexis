@@ -66,7 +66,7 @@ export default function Header5() {
               AMA
             </div>
             <div className="flex flex-col">
-              <span className="text-xl fg-display text-fg-ink leading-tight">Agrawal Mathur</span>
+              <span className="text-xl fg-display text-fg-ink leading-tight">Nexis</span>
               <span className="text-xs font-medium text-fg-mute tracking-wider">
                 &amp; ASSOCIATES
               </span>
