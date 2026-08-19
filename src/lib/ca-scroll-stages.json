@@ -1,0 +1,101 @@
+[
+  {
+    "id": "01",
+    "start": 0.0,
+    "end": 1.1,
+    "eyebrow": "STAGE 01",
+    "heading": "RAW RECORD INTAKE",
+    "body": "Vouchers, bank statements, and vendor invoices collected securely through encrypted links without messy email chains.",
+    "badge": "Document Intake",
+    "callout": { "x": 62, "y": 48, "label": "Unstructured Vouchers" },
+    "stat": "100% Paperless"
+  },
+  {
+    "id": "02",
+    "start": 1.1,
+    "end": 2.0,
+    "eyebrow": "STAGE 02",
+    "heading": "AUTOMATED CONVERGENCE",
+    "body": "Multi-bank feeds, payment gateways, and accounting ledgers pull into a unified ledger workspace.",
+    "badge": "Data Ingestion",
+    "callout": null,
+    "stat": "Instant Sync"
+  },
+  {
+    "id": "03",
+    "start": 2.0,
+    "end": 3.0,
+    "eyebrow": "STAGE 03",
+    "heading": "STRUCTURAL CATEGORIZATION",
+    "body": "Every transaction is mapped to its statutory head — GST rate classes, TDS sections 194C/J/I, and capital vs revenue splits.",
+    "badge": "Classification",
+    "callout": { "x": 70, "y": 42, "label": "Statutory Bucketing" },
+    "stat": "Zero Misclassifications"
+  },
+  {
+    "id": "04",
+    "start": 3.0,
+    "end": 4.5,
+    "eyebrow": "STAGE 04",
+    "heading": "2B / 2A RECONCILIATION",
+    "body": "Purchase registers interlock against portal GSTR-2B data with automated supplier follow-up for missing ITC.",
+    "badge": "Hero Stage · Reconciliation",
+    "callout": { "x": 65, "y": 50, "label": "100% Matched ITC" },
+    "stat": "0% Lost ITC"
+  },
+  {
+    "id": "05",
+    "start": 4.5,
+    "end": 5.4,
+    "eyebrow": "STAGE 05",
+    "heading": "STATUTORY AUDIT & REVIEW",
+    "body": "Senior chartered accountants verify compliance ratios, depreciation schedules, transfer pricing, and Section 43B(h) MSME terms.",
+    "badge": "Partner Audit",
+    "callout": null,
+    "stat": "Dual CA Inspection"
+  },
+  {
+    "id": "06",
+    "start": 5.4,
+    "end": 6.5,
+    "eyebrow": "STAGE 06",
+    "heading": "PARTNER SIGN-OFF & SEAL",
+    "body": "Audit report validation, ICAI UDIN generation, and cryptographic DSC digital signature applied.",
+    "badge": "UDIN Verification",
+    "callout": { "x": 64, "y": 46, "label": "ICAI UDIN Verified" },
+    "stat": "Legally Certified"
+  },
+  {
+    "id": "07",
+    "start": 6.5,
+    "end": 7.6,
+    "eyebrow": "STAGE 07",
+    "heading": "DIRECT PORTAL TRANSMISSION",
+    "body": "Instant, encrypted API transmission directly to Income Tax, GSTN, MCA, and DGFT portals with automated retry resilience.",
+    "badge": "Statutory Transmission",
+    "callout": null,
+    "stat": "< 2s API Dispatch"
+  },
+  {
+    "id": "08",
+    "start": 7.6,
+    "end": 8.7,
+    "eyebrow": "STAGE 08",
+    "heading": "INSTANT ACKNOWLEDGEMENT",
+    "body": "ITR-V, GSTR ARN, and MCA challans generated, verified, and archived into your permanent client vault.",
+    "badge": "Filing Verification",
+    "callout": { "x": 66, "y": 44, "label": "ARN & ITR-V Secured" },
+    "stat": "Archived Vault"
+  },
+  {
+    "id": "09",
+    "start": 8.7,
+    "end": 10.0,
+    "eyebrow": "STAGE 09",
+    "heading": "YEAR-ROUND PEACE OF MIND",
+    "body": "No surprise scrutiny notices, maximum legitimate deductions claimed, and audit-ready books maintained year-round.",
+    "badge": "Financial Clarity",
+    "callout": { "x": 68, "y": 40, "label": "Audit-Ready & Compliant" },
+    "stat": "100% Peace of Mind"
+  }
+]

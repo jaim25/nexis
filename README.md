@@ -1,32 +1,33 @@
-# React + TypeScript + Vite
+# Agrawal Mathur & Associates — Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Next.js (App Router) + TypeScript + Tailwind CSS v4 + Framer Motion.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+cp .env.local.example .env.local   # fill in real Takneek license values
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Takneek licensing
+
+The whole site is gated behind a Takneek license handshake (`src/components/license-provider.tsx`,
+`src/hooks/use-license.ts`), matching the pattern used across other Takneek products. On boot it
+POSTs `{ licenseKey, domain, appId }` to `NEXT_PUBLIC_TAKNEEK_HUB_URL/api/license/verify` and only
+renders the site once the Hub returns `VALID`. See `.env.local.example` for the required variables
+and where to get them (Takneek Command Center — account.takneek.in).
+
+Current license/plan status is visible at `/license` (linked from the footer as "Site Status").
+
+## Structure
+
+- `src/app/` — routes (`/`, `/calendar`, `/updates`, `/library`, `/license`)
+- `src/components/` — page sections and shared UI
+- `src/lib/`, `src/hooks/` — licensing client, utilities
+
+## Linting
+
+```bash
+npm run lint
+```

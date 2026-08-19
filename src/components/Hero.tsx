@@ -1,134 +1,202 @@
+'use client';
+
+import { useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { incomeTaxNewRegime, incomeTaxOldRegime, formatINR } from '@/lib/calculators';
+
+/**
+ * Stripe language (see design-md/stripe.md):
+ * gradient mesh across the upper third, white canvas below, display type at
+ * weight 300 with negative tracking, exactly one filled indigo pill per band,
+ * and tabular figures on every number. The estimator is the product mockup —
+ * Stripe's argument is always "look at the actual thing working".
+ */
+const proofPoints = [
+  { value: '500+', label: 'Clients served' },
+  { value: '15+', label: 'Years in practice' },
+  { value: '12', label: 'Service areas' },
+  { value: '100%', label: 'Compliance rate' },
+];
 
 export default function Hero() {
-  const stats = [
-    { value: '500+', label: 'Clients Served' },
-    { value: '15+', label: 'Years Experience' },
-    { value: '12', label: 'Service Areas' },
-    { value: '100%', label: 'Compliance Rate' },
-  ];
-
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden mesh-bg">
-      {/* Decorative Elements */}
-      <div className="absolute inset-0 pointer-events-none">
-        <svg className="absolute inset-0 w-full h-full opacity-[0.03]" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
-              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#C9A84C" strokeWidth="1"></path>
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#grid)"></rect>
-        </svg>
-      </div>
+    <section id="home" className="relative overflow-hidden bg-sp-canvas">
+      {/* mesh occupies the upper third and bleeds edge to edge */}
+      <div className="sp-mesh pointer-events-none absolute inset-x-0 top-0 h-[78%]" />
+      <div className="pointer-events-none absolute inset-x-0 top-[70%] h-[8%] bg-gradient-to-b from-transparent to-sp-canvas" />
 
-      <div className="relative max-w-7xl mx-auto px-5 md:px-8 pt-32 pb-20 md:py-40 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-        >
-          <div className="inline-block mb-5 px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase bg-vivid-pink/15 text-electric-cyan border border-vivid-pink/30">
-            Roorkee · Uttarakhand · Pan-India
-          </div>
-          
-          <h1 className="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.15] tracking-tight mb-6">
-            Trusted Chartered Accounting <span className="text-electric-cyan italic font-light">&amp; Financial</span> Advisory Services
-          </h1>
-          
-          <p className="text-base md:text-lg leading-relaxed max-w-xl text-white/70 mb-10">
-            Agrawal Mathur & Associates delivers precise, ethical, and client-centric financial advisory — from tax planning and GST compliance to business incorporation and audits — built on a foundation of trust and expertise.
-          </p>
-          
-          <div className="flex flex-wrap gap-4">
-            <button className="px-7 py-3.5 rounded-lg text-sm font-semibold transition-all duration-300 hover:shadow-[0_4px_20px_rgba(255,29,88,0.45)] hover:-translate-y-1 flex items-center gap-2 bg-gradient-to-br from-vivid-pink to-rose-pink text-white shadow-lg">
-              Book Consultation <ArrowRight size={16} />
-            </button>
-            <button className="px-7 py-3.5 rounded-lg text-sm font-semibold transition-all duration-300 hover:-translate-y-1 hover:bg-white/10 flex items-center gap-2 bg-white/5 text-white border border-white/20 backdrop-blur-md">
-              Contact Us
-            </button>
-          </div>
-          
-          <div className="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6">
-            {stats.map((stat, idx) => (
-              <motion.div 
-                key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.4 + idx * 0.1 }}
+      <div className="relative mx-auto max-w-7xl px-5 pt-32 pb-20 md:px-8 md:pt-44 md:pb-28">
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-10">
+          {/* Editorial left column — flush left, no centred badge stack */}
+          <div className="lg:col-span-7">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              className="mb-7 flex items-center gap-3"
+            >
+              <span className="h-px w-10 bg-sp-ink/30" />
+              <span className="text-[10px] font-medium tracking-[0.18em] text-sp-ink-2 uppercase">
+                Roorkee &middot; Uttarakhand &middot; Pan-India
+              </span>
+            </motion.div>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: 'easeOut' }}
+              className="sp-display mb-7 max-w-3xl text-[2.6rem] text-balance text-sp-ink sm:text-6xl lg:text-[4.2rem]"
+            >
+              Chartered accounting that behaves like{' '}
+              <span className="text-sp-primary">infrastructure</span>.
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              className="mb-9 max-w-xl text-base leading-relaxed text-sp-ink-2 md:text-lg"
+            >
+              Agrawal Mathur &amp; Associates delivers precise, ethical, client-centric financial
+              advisory &mdash; tax planning, GST compliance, incorporation and audit &mdash; built
+              on a foundation of trust and expertise.
+            </motion.p>
+
+            {/* one filled pill per band; everything else is a link */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.18 }}
+              className="flex flex-wrap items-center gap-x-7 gap-y-3"
+            >
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2 rounded-full bg-sp-primary px-5 py-2.5 text-[15px] text-white transition-colors hover:bg-sp-primary-deep"
               >
-                <div className="font-serif font-bold text-2xl text-vivid-pink">{stat.value}</div>
-                <div className="font-sans text-[0.65rem] text-white/50 uppercase tracking-widest mt-1">
-                  {stat.label}
-                </div>
-              </motion.div>
-            ))}
+                Book a consultation <ArrowRight size={15} />
+              </a>
+              <a
+                href="tel:+917554293273"
+                className="inline-flex items-center gap-1.5 text-[15px] text-sp-primary transition-colors hover:text-sp-primary-deep"
+              >
+                Talk to an advisor <ArrowRight size={14} />
+              </a>
+            </motion.div>
           </div>
-        </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
-          className="hidden lg:block relative"
-        >
-          <div className="relative rounded-2xl overflow-hidden glass-card">
-            <img 
-              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80" 
-              alt="Professional CA office and financial consulting" 
-              className="w-full h-96 object-cover opacity-80 mix-blend-overlay"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/40 to-transparent"></div>
-            
-            <div className="absolute bottom-0 left-0 right-0 p-8">
-              <div className="flex items-center gap-4 mb-6">
-                <div className="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 bg-gradient-to-br from-vivid-pink to-rose-pink text-white">
-                  <CheckCircle2 size={24} className="text-white" />
-                </div>
-                <div>
-                  <div className="font-serif font-semibold text-white text-lg">Agrawal Mathur & Associates</div>
-                  <div className="font-sans text-sm text-white/60">Chartered Accountants · Est. 2009</div>
-                </div>
-              </div>
-              
-              <div className="grid grid-cols-3 gap-3">
-                {['Tax Advisory', 'GST Expert', 'Audit Ready'].map((tag, i) => (
-                  <div key={i} className="px-3 py-2 rounded-lg text-center text-xs font-medium bg-electric-cyan/20 text-pastel-yellow border border-electric-cyan/30 backdrop-blur-md">
-                    {tag}
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-          
-          {/* Floating badge */}
-          <motion.div 
-            animate={{ y: [0, -10, 0] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -right-6 -top-6 bg-white rounded-2xl p-4 shadow-2xl z-10 hidden xl:block"
+          {/* the working instrument, not a decorative float */}
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.15, ease: 'easeOut' }}
+            className="lg:col-span-5"
           >
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">
-                ✓
-              </div>
-              <div>
-                <div className="text-xs text-gray-500 font-medium">Govt. Registered</div>
-                <div className="text-sm font-bold text-navy-900">Certified CA</div>
-              </div>
-            </div>
+            <TaxEstimatorCard />
           </motion.div>
-        </motion.div>
-      </div>
+        </div>
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
-        <div className="font-sans text-[0.65rem] text-brand-400 tracking-[0.15em] uppercase">Scroll</div>
-        <motion.div 
-          animate={{ height: ['1rem', '2rem', '1rem'] }}
-          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          className="w-[1.5px] bg-gradient-to-b from-brand-400 to-transparent"
-        ></motion.div>
+        {/* hairline proof strip — rules, not four identical cards */}
+        <motion.dl
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.45 }}
+          className="mt-20 grid grid-cols-2 gap-px border-t border-sp-line bg-sp-line md:mt-28 md:grid-cols-4"
+        >
+          {proofPoints.map((p) => (
+            <div key={p.label} className="bg-sp-canvas pt-5 pr-6">
+              <dt className="sp-display tnum text-3xl text-sp-ink md:text-4xl">{p.value}</dt>
+              <dd className="mt-1 text-[13px] text-sp-mute">{p.label}</dd>
+            </div>
+          ))}
+        </motion.dl>
       </div>
     </section>
+  );
+}
+
+function TaxEstimatorCard() {
+  const [income, setIncome] = useState(12_00_000);
+
+  const newTax = useMemo(() => incomeTaxNewRegime(income, true).totalTax, [income]);
+  const oldTax = useMemo(() => incomeTaxOldRegime(income, 1_50_000, true).totalTax, [income]);
+  const cheaper = newTax <= oldTax ? 'new' : 'old';
+  const saving = Math.abs(oldTax - newTax);
+
+  return (
+    <div className="elev-2 overflow-hidden rounded-xl border border-sp-line bg-sp-canvas">
+      <div className="flex items-center justify-between border-b border-sp-line px-5 py-3.5">
+        <span className="text-[13px] font-medium text-sp-ink">Regime comparison</span>
+        <span className="flex items-center gap-1.5 text-[10px] font-medium tracking-wider text-sp-mute uppercase">
+          <span className="h-1.5 w-1.5 rounded-full bg-sp-primary" /> Live
+        </span>
+      </div>
+
+      <div className="px-5 py-5">
+        <label className="mb-6 block">
+          <span className="mb-2 flex items-baseline justify-between">
+            <span className="text-[13px] text-sp-mute">Annual gross income</span>
+            <span className="tnum text-lg text-sp-ink">&#8377;{formatINR(income)}</span>
+          </span>
+          <input
+            type="range"
+            min={3_00_000}
+            max={50_00_000}
+            step={50_000}
+            value={income}
+            onChange={(e) => setIncome(Number(e.target.value))}
+            className="w-full cursor-pointer accent-sp-primary"
+            aria-label="Annual gross income"
+          />
+        </label>
+
+        {/* both regimes side by side — the answer, not one number in isolation */}
+        <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-sp-line bg-sp-line">
+          <Regime label="New regime" amount={newTax} active={cheaper === 'new'} />
+          <Regime label="Old regime" amount={oldTax} active={cheaper === 'old'} note="₹1.5L ded." />
+        </div>
+
+        <p className="mt-4 text-[13px] text-sp-ink-2">
+          The <span className="text-sp-ink">{cheaper} regime</span> saves you{' '}
+          <span className="tnum text-sp-ink">&#8377;{formatINR(saving)}</span> this year.
+        </p>
+      </div>
+
+      <a
+        href="/calculators"
+        className="group flex items-center justify-between border-t border-sp-line bg-sp-soft px-5 py-3.5 transition-colors hover:bg-sp-primary/5"
+      >
+        <span className="text-[13px] font-medium text-sp-ink">Open the full calculator suite</span>
+        <ArrowUpRight
+          size={15}
+          className="text-sp-primary transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+        />
+      </a>
+    </div>
+  );
+}
+
+function Regime({
+  label,
+  amount,
+  active,
+  note,
+}: {
+  label: string;
+  amount: number;
+  active: boolean;
+  note?: string;
+}) {
+  return (
+    <div className={`p-4 ${active ? 'bg-sp-primary/6' : 'bg-sp-canvas'}`}>
+      <div className="mb-1 flex items-center gap-1.5">
+        <span className="text-[11px] tracking-wide text-sp-mute uppercase">{label}</span>
+        {active && <span className="h-1.5 w-1.5 rounded-full bg-sp-primary" />}
+      </div>
+      <div className={`tnum text-2xl ${active ? 'text-sp-primary' : 'text-sp-ink'}`}>
+        &#8377;{formatINR(amount)}
+      </div>
+      {note && <div className="tnum mt-0.5 text-[11px] text-sp-mute">{note}</div>}
+    </div>
   );
 }

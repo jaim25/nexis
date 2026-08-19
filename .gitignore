@@ -10,7 +10,11 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.next
 *.local
+*.tsbuildinfo
+
+.claude/
 
 # Editor directories and files
 .vscode/*

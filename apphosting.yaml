@@ -1,0 +1,22 @@
+# Settings to manage and configure a Firebase App Hosting backend.
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  maxInstances: 1
+  cpu: 1
+  memoryMiB: 1024
+
+env:
+  # TK-DEV-TEST-0001 for now — same dev/test license used all through this
+  # session's verification. Swap for a dedicated production key before this
+  # is treated as the real go-live config (see PROJECT_STATE.md).
+  - variable: NEXT_PUBLIC_TAKNEEK_LICENSE_KEY
+    value: TK-DEV-TEST-0001
+  - variable: NEXT_PUBLIC_APP_ID
+    value: CA_PRO_V1
+  - variable: NEXT_PUBLIC_TAKNEEK_HUB_URL
+    value: https://takneek.in
+  - variable: NEXT_PUBLIC_SITE_URL
+    value: https://ca.takneek.in
+  - variable: NEXT_PUBLIC_TAKNEEK_VERIFY_PUBLIC_KEY
+    value: "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE0f2XWW8j9ss4CvIjyUlubgpxSnWG\nrnEYJiXXxa5d58/0sS+zrmOZrPGUJWAuIwzJFE+ayp6b5cqgkDZQFCTgPg==\n-----END PUBLIC KEY-----"

@@ -1,0 +1,553 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  /* ==========================================================================
+     DESIGN TOKENS — Agrawal Mathur & Associates brand
+     ========================================================================== */
+  --color-vivid-pink: #ff1d58;
+  --color-rose-pink: #f75990;
+  --color-pastel-yellow: #fff685;
+  --color-electric-cyan: #00ddff;
+  --color-royal-blue: #0049b7;
+
+  --color-primary: #ff1d58;
+  --color-secondary: #f75990;
+  --color-accent: #00ddff;
+  --color-yellow-accent: #fff685;
+
+  /* brand-* is a true tint/shade ramp of the primary (vivid pink),
+     used for subtle surfaces, borders and hover states */
+  --color-brand-50: #fff1f5;
+  --color-brand-100: #ffe0ea;
+  --color-brand-200: #ffc2d5;
+  --color-brand-300: #ff8fae;
+  --color-brand-400: #ff5c87;
+  --color-brand-500: #ff1d58;
+  --color-brand-600: #db0f45;
+  --color-brand-700: #b00939;
+  --color-brand-800: #85072c;
+  --color-brand-900: #4d0419;
+
+  --color-navy-50: #f3f6fd;
+  --color-navy-100: #e2e8fa;
+  --color-navy-200: #c2d0f5;
+  --color-navy-300: #7c93d6;
+  --color-navy-400: #3d53a0;
+  --color-navy-500: #1c2d6b;
+  --color-navy-600: #131f52;
+  --color-navy-700: #0c1640;
+  --color-navy-800: #081030;
+  --color-navy-900: #050e2b; /* Deep Royal Base */
+  --color-navy-950: #03081b;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-grotesk: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
+
+  /* ==========================================================================
+     PER-PAGE DESIGN LANGUAGES
+     Each home variant ships a different design system so a client can pick the
+     look they want. Tokens are derived from the DESIGN.md files vendored in
+     /design-md — see DESIGN.md at the repo root for the page → language map.
+     Namespaces: sp=Stripe(/) ln=Linear(/home2) ws=Wise(/home3)
+                 nt=Notion(/home4) fg=Figma(/home5)
+     ========================================================================== */
+
+  /* --- /  ·  Stripe: financial infrastructure, light canvas, gradient mesh --- */
+  --color-sp-canvas: #ffffff;
+  --color-sp-soft: #f6f9fc;
+  --color-sp-cream: #f5e9d4;
+  --color-sp-ink: #0d253d;
+  --color-sp-ink-2: #273951;
+  --color-sp-mute: #64748d;
+  --color-sp-line: #e3e8ee;
+  --color-sp-line-input: #a8c3de;
+  --color-sp-primary: #533afd;
+  --color-sp-primary-deep: #4434d4;
+  --color-sp-primary-soft: #665efd;
+  --color-sp-primary-pale: #b9b9f9;
+  --color-sp-dark: #1c1e54;
+  --color-sp-ruby: #ea2261;
+  --color-sp-magenta: #f96bee;
+
+  /* --- /home2  ·  Linear: near-black software-craft, one chromatic accent --- */
+  --color-ln-canvas: #010102;
+  --color-ln-s1: #0f1011;
+  --color-ln-s2: #141516;
+  --color-ln-s3: #18191a;
+  --color-ln-ink: #f7f8f8;
+  --color-ln-muted: #d0d6e0;
+  --color-ln-subtle: #8a8f98;
+  --color-ln-tertiary: #62666d;
+  --color-ln-line: #23252a;
+  --color-ln-line-2: #34343a;
+  --color-ln-primary: #5e6ad2;
+  --color-ln-primary-hover: #828fff;
+
+  /* --- /home3  ·  Wise: lime accent, weight-900 display, sage neutrals --- */
+  --color-ws-lime: #9fe870;
+  --color-ws-lime-active: #cdffad;
+  --color-ws-pale: #e2f6d5;
+  --color-ws-ink: #0e0f0c;
+  --color-ws-forest: #163300;
+  --color-ws-body: #454745;
+  --color-ws-mute: #868685;
+  --color-ws-canvas: #ffffff;
+  --color-ws-soft: #e8ebe6;
+  --color-ws-orange: #ffc091;
+  --color-ws-cyan: #38c8ff;
+  --color-ws-positive: #2ead4b;
+
+  /* --- /home4  ·  Notion: navy band, purple pill, pastel tint cards --- */
+  --color-nt-primary: #5645d4;
+  --color-nt-primary-pressed: #4534b3;
+  --color-nt-navy: #0a1530;
+  --color-nt-navy-deep: #070f24;
+  --color-nt-navy-mid: #1a2a52;
+  --color-nt-ink: #1a1a1a;
+  --color-nt-charcoal: #37352f;
+  --color-nt-slate: #5d5b54;
+  --color-nt-canvas: #ffffff;
+  --color-nt-surface: #f6f5f4;
+  --color-nt-line: #e5e3df;
+  --color-nt-peach: #ffe8d4;
+  --color-nt-rose: #fde0ec;
+  --color-nt-mint: #d9f3e1;
+  --color-nt-lavender: #e6e0f5;
+  --color-nt-sky: #dcecfa;
+  --color-nt-yellow: #fef7d6;
+  --color-nt-orange: #dd5b00;
+  --color-nt-teal: #2a9d99;
+  --color-nt-gold: #f5d75e;
+  --color-nt-pink: #ff64c8;
+
+  /* --- /home5  ·  Figma: mono editorial + oversized pastel colour blocks --- */
+  --color-fg-ink: #000000;
+  --color-fg-canvas: #ffffff;
+  --color-fg-line: #e6e6e6;
+  --color-fg-line-soft: #f1f1f1;
+  --color-fg-soft: #f7f7f5;
+  --color-fg-lime: #dceeb1;
+  --color-fg-lilac: #c5b0f4;
+  --color-fg-cream: #f4ecd6;
+  --color-fg-pink: #efd4d4;
+  --color-fg-mint: #c8e6cd;
+  --color-fg-coral: #f3c9b6;
+  --color-fg-navy: #1f1d3d;
+  --color-fg-magenta: #ff3d8b;
+  --color-fg-mute: #5f5f5f;
+
+  /* --- /home6  ·  Apple: monochrome premium, black product tiles --- */
+  --color-ap-canvas: #ffffff;
+  --color-ap-parchment: #f5f5f7;
+  --color-ap-pearl: #fafafc;
+  --color-ap-ink: #1d1d1f;
+  --color-ap-ink-80: #333333;
+  --color-ap-ink-48: #7a7a7a;
+  --color-ap-line: #e0e0e0;
+  --color-ap-line-soft: #f0f0f0;
+  --color-ap-primary: #0066cc;
+  --color-ap-primary-focus: #0071e3;
+  --color-ap-on-dark: #2997ff;
+  --color-ap-black: #000000;
+  --color-ap-tile: #272729;
+  --color-ap-tile-2: #2a2a2c;
+  --color-ap-chip: #d2d2d7;
+  --color-ap-body-muted: #cccccc;
+
+  /* --- /home7  ·  Claude: warm cream, serif display, clay accent --- */
+  --color-cl-canvas: #faf9f5;
+  --color-cl-soft: #f5f0e8;
+  --color-cl-card: #efe9de;
+  --color-cl-cream-strong: #e8e0d2;
+  --color-cl-ink: #141413;
+  --color-cl-body: #3d3d3a;
+  --color-cl-body-strong: #252523;
+  --color-cl-muted: #6c6a64;
+  --color-cl-muted-soft: #8e8b82;
+  --color-cl-line: #e6dfd8;
+  --color-cl-line-soft: #ebe6df;
+  --color-cl-primary: #cc785c;
+  --color-cl-primary-active: #a9583e;
+  --color-cl-dark: #181715;
+  --color-cl-dark-soft: #1f1e1b;
+  --color-cl-dark-elevated: #252320;
+  --color-cl-on-dark: #faf9f5;
+  --color-cl-on-dark-soft: #a09d96;
+  --color-cl-teal: #5db8a6;
+  --color-cl-amber: #e8a55a;
+
+  /* --- /home8  ·  Warp: dark warm terminal, bone type, vivid beams --- */
+  --color-wp-canvas: #2b2622;
+  --color-wp-soft: #383330;
+  --color-wp-deep: #211d1a;
+  --color-wp-ink: #f7f5f0;
+  --color-wp-body: #c9c0ad;
+  --color-wp-body-strong: #dad2c1;
+  --color-wp-mute: #aea69c;
+  --color-wp-line: #3f3a36;
+  --color-wp-beam-1: #f26d5b;
+  --color-wp-beam-2: #a97bf5;
+  --color-wp-beam-3: #4cc4d6;
+
+  /* --- /home9  ·  IBM Carbon: strict grid, blue 60, mechanical --- */
+  --color-ib-canvas: #ffffff;
+  --color-ib-s1: #f4f4f4;
+  --color-ib-s2: #e0e0e0;
+  --color-ib-ink: #161616;
+  --color-ib-ink-muted: #525252;
+  --color-ib-ink-subtle: #8c8c8c;
+  --color-ib-line: #e0e0e0;
+  --color-ib-primary: #0f62fe;
+  --color-ib-blue-60: #0043ce;
+  --color-ib-blue-80: #002d9c;
+  --color-ib-inverse: #161616;
+  --color-ib-inverse-s1: #262626;
+  --color-ib-inverse-ink-muted: #c6c6c6;
+  --color-ib-success: #24a148;
+  --color-ib-warning: #f1c21b;
+
+  /* --- /home10 ·  Mastercard: putty cream, signal orange, orbits --- */
+  --color-mc-canvas: #f3f0ee;
+  --color-mc-lifted: #fcfbfa;
+  --color-mc-bone: #f4f4f4;
+  --color-mc-ink: #141413;
+  --color-mc-body: #4a4744;
+  --color-mc-muted: #78736e;
+  --color-mc-line: #ded8d3;
+  --color-mc-orange: #cf4500;
+  --color-mc-orange-light: #f37338;
+  --color-mc-clay: #9a3a0a;
+  --color-mc-white: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    /* neutral base — each home variant paints its own canvas on <main> */
+    @apply bg-white text-navy-900 font-sans selection:bg-vivid-pink/30 selection:text-navy-950;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-electric-cyan;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-navy-950;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-royal-blue/60 rounded-full hover:bg-vivid-pink transition-colors;
+}
+
+/* Dynamic Mesh Gradient Background */
+.mesh-bg {
+  background-color: #050e2b;
+  background-image:
+    radial-gradient(at 40% 20%, rgba(255, 29, 88, 0.25) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(0, 221, 255, 0.2) 0px, transparent 50%),
+    radial-gradient(at 0% 50%, rgba(255, 246, 133, 0.12) 0px, transparent 50%),
+    radial-gradient(at 80% 50%, rgba(247, 89, 144, 0.2) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(0, 73, 183, 0.3) 0px, transparent 50%),
+    radial-gradient(at 80% 100%, rgba(255, 29, 88, 0.15) 0px, transparent 50%),
+    radial-gradient(at 0% 0%, rgba(0, 221, 255, 0.25) 0px, transparent 50%);
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-md border border-white/15 shadow-xl;
+}
+
+/* ==========================================================================
+   DISPLAY TYPE — one signature per design language.
+   The weight/tracking pairing is what makes each page read as a different
+   brand; sizes stay in the Tailwind scale at the call site.
+   ========================================================================== */
+
+/* Stripe: thin editorial air. Weight above 300 collapses the language. */
+.sp-display {
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  font-feature-settings: 'ss01';
+}
+
+/* Linear: dense geometric, the tightest tracking in the set. */
+.ln-display {
+  font-family: var(--font-grotesk);
+  font-weight: 600;
+  letter-spacing: -0.038em;
+  line-height: 1.02;
+}
+
+/* Wise: near-black weight 900, almost no tracking, sub-1 leading. */
+.ws-display {
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 0.94;
+}
+
+/* Notion: friendly semibold with generous leading. */
+.nt-display {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+/* Figma: oversized and light, set against flat colour blocks. */
+.fg-display {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+/* Stripe's gradient mesh: cream → sherbet → lavender → indigo → ruby, washed
+   across the upper third. Organic blob stops, not a linear ramp — a flat
+   two-stop gradient reads as a template, which is the thing to avoid. */
+.sp-mesh {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(at 8% 8%, rgba(245, 233, 212, 0.95) 0px, transparent 55%),
+    radial-gradient(at 32% 0%, rgba(249, 107, 238, 0.28) 0px, transparent 48%),
+    radial-gradient(at 58% 12%, rgba(83, 58, 253, 0.32) 0px, transparent 50%),
+    radial-gradient(at 88% 4%, rgba(234, 34, 97, 0.24) 0px, transparent 45%),
+    radial-gradient(at 76% 40%, rgba(102, 94, 253, 0.22) 0px, transparent 52%),
+    radial-gradient(at 14% 46%, rgba(245, 233, 212, 0.7) 0px, transparent 50%),
+    radial-gradient(at 46% 58%, rgba(255, 255, 255, 0.9) 0px, transparent 60%);
+}
+
+/* Apple: tight semibold, near-zero tracking, generous leading. */
+.ap-display {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.06;
+}
+
+/* Claude: a book serif at regular weight — the only serif display in the set. */
+.cl-display {
+  font-family: var(--font-source-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  line-height: 1.1;
+}
+
+/* Warp: light weight, wide sizes, terminal calm. */
+.wp-display {
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+/* IBM Carbon: Plex at 300 — the grid does the shouting, not the weight. */
+.ib-display {
+  font-family: var(--font-plex), system-ui, sans-serif;
+  font-weight: 300;
+  letter-spacing: -0.008em;
+  line-height: 1.1;
+}
+
+/* Mastercard: geometric medium with tight tracking. */
+.mc-display {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* Tabular figures for every money / metric cell. Non-negotiable on a
+   chartered-accountancy site: proportional digits make ₹ columns wobble. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* ==========================================================================
+   MOTION LAYER — shared by /home6…/home10.
+   Scroll reveals live in src/components/reveal.tsx (framer-motion), not here:
+   native `animation-timeline: view()` is Chromium-only, and these pages ship
+   as sellable templates where no motion in Safari/Firefox is a defect. What
+   remains below is ambient, time-based motion that works everywhere.
+   ========================================================================== */
+
+/* Reveal elements start at opacity 0 and are animated in by JS. With
+   scripting off that never happens, so force them visible rather than
+   serving blank sections. */
+@media (scripting: none) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
+
+/* --- always-on ambient motion (not scroll-linked) --- */
+@keyframes auroraDrift {
+  0% {
+    transform: translate3d(-8%, -4%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(8%, 6%, 0) scale(1.15);
+  }
+  100% {
+    transform: translate3d(-6%, 5%, 0) scale(1.05);
+  }
+}
+@keyframes marqueeX {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes orbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes caretBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.anim-aurora {
+  animation: auroraDrift 19s ease-in-out infinite alternate;
+}
+.anim-marquee {
+  animation: marqueeX 38s linear infinite;
+}
+.anim-orbit {
+  animation: orbitSpin 30s linear infinite;
+}
+.anim-orbit-reverse {
+  animation: orbitSpin 44s linear infinite reverse;
+}
+.anim-caret {
+  animation: caretBlink 1.05s step-end infinite;
+}
+
+/* Shared elevation scale — replaces the ad-hoc shadow-xl/2xl mix. */
+.elev-1 {
+  box-shadow: 0 1px 3px rgba(13, 37, 61, 0.08);
+}
+.elev-2 {
+  box-shadow:
+    0 8px 24px rgba(13, 37, 61, 0.08),
+    0 2px 6px rgba(13, 37, 61, 0.04);
+}
+.elev-3 {
+  box-shadow:
+    0 24px 60px rgba(13, 37, 61, 0.12),
+    0 6px 16px rgba(13, 37, 61, 0.06);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+#cursor-trailer {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* animation-timeline must be reset too: duration is ignored on a scroll
+       timeline, so without this the scroll-driven reveals keep running. */
+    animation-timeline: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom Floating Animations for Home2 */
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(14px) rotate(-2deg);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 6s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.text-stroke-watermark {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.07);
+  color: transparent;
+}
